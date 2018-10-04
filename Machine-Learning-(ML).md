@@ -4,7 +4,7 @@ Generally these decisions are meant to solve a problem not being solved by tradi
 
 # [ML Problems & Types](https://github.com/dudycooly/Glossory/wiki/ML:-Problem-Types) 
 # Trending...
-* [2018 Trend] (https://www.entrepreneur.com/article/307589)
+* [2018 Trend](https://www.entrepreneur.com/article/307589)
 * [Top list for 2017](https://www.quora.com/What-are-the-Top-10-problems-in-Machine-Learning-for-2017)
 * [Coding challenges from OpenAI](https://openai.com/requests-for-research/)
 
