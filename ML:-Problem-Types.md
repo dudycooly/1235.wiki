@@ -1,0 +1,8 @@
+## **Classification**: 
+Data is labelled meaning it is assigned a class, for example given a mail is spam/non-spam or a transaction is fraud/non-fraud. The goal of model is to assign labels to new unlabelled pieces of data. This can be thought of as a discrimination problem, modelling the differences or similarities between groups.
+## **Regression**: 
+Technically, it is a classification, however data is labelled with a real value (think floating point) or continuous value rather then a label. Examples analysing time series data like the price of a stock over time or predicting house price for a given constraint, The decision being modelled is what value to predict for new unpredicted data.
+## **Clustering**: 
+Data is not labelled, but can be divided into groups based on similarity and other measures of natural structure in the data. An example would be organising pictures by faces without names, where the human user has to assign names to groups, like Google group photos by recognising similar faces and ask you to tag
+## **Rule Extraction**: 
+Data is used as the basis for the extraction of propositional rules (if-then business rules) to discover statistically supportable relationships between attributes in the data as oppose to predicting value. An example is the discovery of the relationship between the purchase of beer and diapers (this is data mining folk-law, true or not, it’s illustrative of the desire and opportunity).
