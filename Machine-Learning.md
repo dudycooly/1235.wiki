@@ -1,6 +1,5 @@
 # [Algorithms](https://github.com/dudycooly/Glossory/wiki/Machine-Learning)
-
-
+## [Neural Networks] (https://github.com/dudycooly/Glossory/wiki/ML:-Neural-Networks)
 
 ## Big-O
 ![](https://cdn-images-1.medium.com/max/2000/1*pyjKFzd64si8TjbzbFh1JA.png)
