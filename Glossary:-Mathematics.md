@@ -1,3 +1,4 @@
+Math Concepts for ML : http://users.umiacs.umd.edu/~hal/courses/2013S_ML/math4ml.pdf
 
 
 ## Euclidean distance
