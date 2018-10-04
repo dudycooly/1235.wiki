@@ -1,15 +1,5 @@
-# ML Algorithms
-![](https://cdn-images-1.medium.com/max/1400/1*tEo4x2-2iOZcnhSF13rUTA.png)
+# [Algorithms](https://github.com/dudycooly/Glossory/wiki/Machine-Learning)
 
-Read thru: https://machinelearningmastery.com/a-tour-of-machine-learning-algorithms/
-
-## Neural Networks
-![](https://cdn-images-1.medium.com/max/1000/1*gccuMDV8fXjcvz1RSk4kgQ.png)
-
-### Graphs
-![](http://www.asimovinstitute.org/wp-content/uploads/2016/12/neuralnetworkgraphs.png)
-
-Source & Read thru here : http://www.asimovinstitute.org/neural-network-zoo/
 
 
 ## Big-O
