@@ -1,6 +1,11 @@
-  * Big-O notation
-    - [CS50 video](https://www.youtube.com/watch?v=IM9sHGlYV5A)
-    - [Wikipedia article](https://en.wikipedia.org/wiki/Time_complexity)
+# Data Structures
+![](https://cdn-images-1.medium.com/max/800/1*JjZYjvyBurwgQa1RBRtzAA.png)
+[Read More >>](https://hackernoon.com/50-data-structure-and-algorithms-interview-questions-for-programmers-b4b1ac61f5b0)
+  
+# Big-O notation
+* [CS50 video](https://www.youtube.com/watch?v=IM9sHGlYV5A)
+* [Wikipedia article](https://en.wikipedia.org/wiki/Time_complexity)
+
 ![](https://cdn-images-1.medium.com/max/2000/1*pyjKFzd64si8TjbzbFh1JA.png)
 Source: [Becominghuman.ai](https://becominghuman.ai/cheat-sheets-for-ai-neural-networks-machine-learning-deep-learning-big-data-678c51b4b463)
 
