@@ -4,6 +4,7 @@ Generally these decisions are meant to solve a problem not being solved by tradi
 
 ML solves these problems quicker than human/traditional algorithm (**FAST**),with less human effort (**Automated**) but with better **Accuracy**. They **SCALE** well and adopts for unexpected inputs
 
+![](https://geospatialmedia.s3.amazonaws.com/wp-content/uploads/2017/05/AAEAAQAAAAAAAAhPAAAAJDlkMWMwNTA1LTZkZjUtNDA5MS1hYT.jpg)
 # [ML Problems & Types](https://github.com/dudycooly/Glossory/wiki/ML:-Problem-Types) 
 ![](https://cdn-images-1.medium.com/max/1400/1*tEo4x2-2iOZcnhSF13rUTA.png)
 # Trending...
