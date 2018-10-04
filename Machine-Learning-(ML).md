@@ -5,8 +5,8 @@ Generally these decisions are meant to solve a problem not being solved by gener
 Examples of [Simple Problems](https://github.com/dudycooly/Glossory/wiki/ML:-Problem-Types) that we are familiar in day to day life 
 
 Current Problems 
-[Top list for 2017](https://www.quora.com/What-are-the-Top-10-problems-in-Machine-Learning-for-2017)
-[OpenAI](https://openai.com/requests-for-research/)
+* [Top list for 2017](https://www.quora.com/What-are-the-Top-10-problems-in-Machine-Learning-for-2017)
+* [OpenAI](https://openai.com/requests-for-research/)
 
 
 ![](https://cdn-images-1.medium.com/max/1400/1*tEo4x2-2iOZcnhSF13rUTA.png)
