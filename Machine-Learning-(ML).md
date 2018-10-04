@@ -2,6 +2,8 @@
 
 Generally these decisions are meant to solve a problem not being solved by traditional software applications.The traditional software applications are programmed to work within known domain/range and not built to learn from experience 
 
+ML solves these problems quicker than human/traditional algorithm (**FAST**),with less human effort (**Automated**) but with better **Accuracy**. They **SCALE** well and adopts for unexpected inputs
+
 # [ML Problems & Types](https://github.com/dudycooly/Glossory/wiki/ML:-Problem-Types) 
 ![](https://cdn-images-1.medium.com/max/1400/1*tEo4x2-2iOZcnhSF13rUTA.png)
 # Trending...
