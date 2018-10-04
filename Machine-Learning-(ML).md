@@ -15,5 +15,6 @@ ML solves these problems quicker than human/traditional algorithm (**FAST**),wit
 # [Python](https://github.com/dudycooly/Glossory/wiki/Python)
 # [Eco system](https://github.com/dudycooly/Glossory/wiki/Data-Science)
 ![](https://www.wowza.com/uploads/images/Ai_machine_learning_deep_learning.png)
-And way it changes business perspective on data..
+
+And way it changes the business perspective on data..
 ![](https://sintelix.com/wp-content/uploads/2018/06/analytics-7-1500x844.png)
