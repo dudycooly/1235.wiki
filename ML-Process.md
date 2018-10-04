@@ -1,7 +1,8 @@
-##  Step 1: [Define your problem](http://machinelearningmastery.com/how-to-define-your-machine-learning-problem/)
+##  Step 1: Define your problem
    * What is the problem? Describe the problem informally and formally and list assumptions and similar problems.
    * Why does the problem need to be solve? List your motivation for solving the problem, the benefits a solution provides and how the solution will be used.
    * How would I solve the problem? Describe how the problem would be solved manually to flush domain knowledge.
+[Read More>>](http://machinelearningmastery.com/how-to-define-your-machine-learning-problem/)
 
 ##  Step 2: Prepare your data.
    * How to Prepare Data For Machine Learning
