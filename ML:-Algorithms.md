@@ -1,5 +1,5 @@
 # ML Algorithms
-![](https://cdn-images-1.medium.com/max/1400/1*tEo4x2-2iOZcnhSF13rUTA.png)
+![](https://s3.amazonaws.com/MLMastery/MachineLearningAlgorithms.png?__s=qobtooysrpsrn4vjpyom)
 
 Read thru: https://machinelearningmastery.com/a-tour-of-machine-learning-algorithms/
 
