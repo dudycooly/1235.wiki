@@ -3,5 +3,5 @@
 
 [Read more about algorithms >>](https://machinelearningmastery.com/a-tour-of-machine-learning-algorithms/)
 
-# [Algorithms to watch in 2018](http://bigdata-madesimple.com/10-machine-learning-algorithms-know-2018/)
+# [Must learn for 2018](http://bigdata-madesimple.com/10-machine-learning-algorithms-know-2018/)
 
