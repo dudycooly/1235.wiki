@@ -14,6 +14,6 @@ ML solves these problems quicker than human/traditional algorithm (**FAST**),wit
 # [Programming Complexity](https://github.com/dudycooly/Glossory/wiki/Program:-Algorithms,-Big-O)
 # [Python](https://github.com/dudycooly/Glossory/wiki/Python)
 # Eco system
-![](https://sintelix.com/wp-content/uploads/2018/06/analytics-9.gif)
+![](https://sintelix.com/wp-content/uploads/2018/06/analytics-7-1500x844.png)
 ![](https://geospatialmedia.s3.amazonaws.com/wp-content/uploads/2017/05/AAEAAQAAAAAAAAhPAAAAJDlkMWMwNTA1LTZkZjUtNDA5MS1hYT.jpg)
 ![](https://www.wowza.com/uploads/images/Ai_machine_learning_deep_learning.png)
