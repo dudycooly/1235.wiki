@@ -1,10 +1,9 @@
-> Machine Learning is the training of a model from data that generalizes a decision against a performance measure.
+> Machine Learning gives computers the ability to learn without being explicitly programmed - 1959, Arthur Samuel
 
-Generally these decisions are meant to solve a problem not being solved by traditional software applications.The traditional software applications are programmed to work within known domain/range and not built to learn from experience 
+This ability helps to solve a problem, that was solved by traditional software applications. The traditional software applications are programmed to work within known domain/range and not built to learn from experience 
 
 ML solves these problems quicker than human/traditional algorithm (**FAST**),with less human effort (**Automated**) but with better **Accuracy**. They **SCALE** well and adopts for unexpected inputs
 
-![](https://geospatialmedia.s3.amazonaws.com/wp-content/uploads/2017/05/AAEAAQAAAAAAAAhPAAAAJDlkMWMwNTA1LTZkZjUtNDA5MS1hYT.jpg)
 # [ML Problems & Types](https://github.com/dudycooly/Glossory/wiki/ML:-Problem-Types) 
 ![](https://cdn-images-1.medium.com/max/1400/1*tEo4x2-2iOZcnhSF13rUTA.png)
 # Trending...
@@ -14,3 +13,6 @@ ML solves these problems quicker than human/traditional algorithm (**FAST**),wit
 # [ML Algorithms](https://github.com/dudycooly/Glossory/wiki/ML:-Algorithms)
 # [Programming Complexity](https://github.com/dudycooly/Glossory/wiki/Program:-Algorithms,-Big-O)
 # [Python](https://github.com/dudycooly/Glossory/wiki/Python)
+# Eco system
+![](https://geospatialmedia.s3.amazonaws.com/wp-content/uploads/2017/05/AAEAAQAAAAAAAAhPAAAAJDlkMWMwNTA1LTZkZjUtNDA5MS1hYT.jpg)
+![](https://www.wowza.com/uploads/images/Ai_machine_learning_deep_learning.png)
