@@ -1,13 +1,4 @@
 # [Algorithms](https://github.com/dudycooly/Glossory/wiki/Machine-Learning)
-## [Neural Networks] (https://github.com/dudycooly/Glossory/wiki/ML:-Neural-Networks)
-
-## Big-O
-![](https://cdn-images-1.medium.com/max/2000/1*pyjKFzd64si8TjbzbFh1JA.png)
-Source: [Becominghuman.ai](https://becominghuman.ai/cheat-sheets-for-ai-neural-networks-machine-learning-deep-learning-big-data-678c51b4b463)
-
-
-# Python
-## Scikit-learn Algorithm
-![](http://1.bp.blogspot.com/-ME24ePzpzIM/UQLWTwurfXI/AAAAAAAAANw/W3EETIroA80/s1600/drop_shadows_background.png)
-
-All other python cheat sheets : https://www.datacamp.com/community/data-science-cheatsheets
+## [Neural Networks](https://github.com/dudycooly/Glossory/wiki/ML:-Neural-Networks)
+# [Programming Complexity](https://github.com/dudycooly/Glossory/wiki/PL:-Big-O)
+# [Python](https://github.com/dudycooly/Glossory/wiki/Python)
