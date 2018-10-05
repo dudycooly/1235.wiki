@@ -11,15 +11,20 @@ The algorithm will use training dataset containing input data (your predictors) 
 ![](https://3qeqpr26caki16dnhd19sv6by6v-wpengine.netdna-ssl.com/wp-content/uploads/2013/11/Supervised-Learning-Algorithms.png)
 
 Underlying idea is to identify a ++**generalized or approximated**++ function that maps input to output.  With this function, a prediction model will be formed to predict output for new data with some accuracy.
+
 ![](https://blogs.nvidia.com/wp-content/uploads/2018/07/Supervised_machine_learning_in_a_nutshell.svg_-672x210.png)
 
 When to use: To analyse a fully labelled (the value to be predicated for new input) data set
 
 ## Unsupervised
-On the other hand, unsupervised learning does not use output data. It learns from input data is not labeled and does not have a known result. The goal is to organize data by similarity by a mathematical process to ++**deducing structures**++ present in the input data 
+On the other hand, unsupervised learning does not use output data. It learns from input data is not labeled and does not have a known result. 
+
 ![](https://qph.fs.quoracdn.net/main-qimg-227a03cf243a2015aa98a03fc3976860.webp)
 
-When to use: To pre-process the data, during the exploratory analysis or to pre-train supervised learning algorithms.
+The goal is to organize data by similarity by a mathematical process by ++**deducing structures**++ present in the input data
+![](https://qph.fs.quoracdn.net/main-qimg-e510d5175c56d0b7d78e8c59a7a8c8d5)
+
+_**When to use:**_ To pre-process the data, during the exploratory analysis or to pre-train supervised learning algorithms.
 
 ## Semi-Supervised
 A combination of both Supervised/Unsupervised, will learn from a dataset with both labeled and unlabeled data. 
