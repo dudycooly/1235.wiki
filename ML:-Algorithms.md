@@ -23,7 +23,8 @@ On the other hand, unsupervised learning does not use output data. It learns fro
 
 The goal is to organize data by similarity by a mathematical process by ++**deducing structures**++ present in the input data
 
-![](https://qph.fs.quoracdn.net/main-qimg-e510d5175c56d0b7d78e8c59a7a8c8d5)
+![](https://www.datavedas.com/wp-content/uploads/2018/05/3.1.2-UNSUPERVISED-LEARNING-1-K-1.jpg)
+[Another example](https://qph.fs.quoracdn.net/main-qimg-e510d5175c56d0b7d78e8c59a7a8c8d5)
 
 _**When to use:**_ To pre-process the data, during the exploratory analysis or to pre-train supervised learning algorithms.
 
