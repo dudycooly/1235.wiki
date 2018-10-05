@@ -1,4 +1,4 @@
-# ML Problems
+# Problems
 * Spam Detection: Given email in an inbox, identify those email messages that are spam and those that are not. Having a model of this problem would allow a program to leave non-spam emails in the inbox and move spam emails to a spam folder. We should all be familiar with this example.
 * Credit Card Fraud Detection: Given credit card transactions for a customer in a month, identify those transactions that were made by the customer and those that were not. A program with a model of this decision could refund those transactions that were fraudulent.
 * Digit Recognition: Given a zip codes hand written on envelops, identify the digit for each hand written character. A model of this problem would allow a computer program to read and understand handwritten zip codes and sort envelops by geographic region.
@@ -11,7 +11,7 @@
 ## [Most talked about Real World Problems in 2018](https://www.redpixie.com/blog/examples-of-machine-learning)
 
 # Problem Types
-The above problems can be grouped under the following types
+The above problems can be grouped depending on its end goal
 
 ## **Classification**: 
 Data is labelled meaning it is assigned a class, for example given a mail is spam/non-spam or a transaction is fraud/non-fraud. The goal of model is to assign labels to new unlabelled pieces of data. This can be thought of as a discrimination problem, modelling the differences or similarities between groups.
