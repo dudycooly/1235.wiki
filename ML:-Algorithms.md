@@ -22,6 +22,7 @@ On the other hand, unsupervised learning does not use output data. It learns fro
 ![](https://qph.fs.quoracdn.net/main-qimg-227a03cf243a2015aa98a03fc3976860.webp)
 
 The goal is to organize data by similarity by a mathematical process by ++**deducing structures**++ present in the input data
+
 ![](https://qph.fs.quoracdn.net/main-qimg-e510d5175c56d0b7d78e8c59a7a8c8d5)
 
 _**When to use:**_ To pre-process the data, during the exploratory analysis or to pre-train supervised learning algorithms.
@@ -36,6 +37,7 @@ One of part of algorithm, called the generator, tries to create new data points 
 When to use: This method is particularly useful when extracting relevant features from the data is difficult, and labeling examples is a time-intensive task for experts.
 
 ## Reinforced
+Algorithm (aka Agent in this case) focus on the end goal over structure of data. 
 We use cues to train a dog to perform certain tasks and reward the dog for its action
 
 Reinforcement learning operates on the same principle, AI agents (Mouse) are attempting to find the optimal way to accomplish a particular goal (finding nearest route to cheese), or improve performance on a specific task. As the agent takes action that goes toward the goal, it receives a reward. The overall aim: predict the best next step to take to earn the biggest final reward.
