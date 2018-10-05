@@ -6,15 +6,29 @@ ML algorithms can be grouped either by its learning style or similarities in way
 
 # Learning Styles
 ## Supervised 
-The model will use training dataset containing input data (your predictors) and the output value you want to predict (which can be discrete or numeric) to learn a link between input and output. Underlying idea is a generalized or approximated function is identified to map input to output.  With this function, the model can be used to predict output on new data with some accuracy.
+The algorithm will use training dataset containing input data (your predictors) and the output value you want to predict (which can be discrete or numeric) to learn a link between input and output.
 
 ![](https://3qeqpr26caki16dnhd19sv6by6v-wpengine.netdna-ssl.com/wp-content/uploads/2013/11/Supervised-Learning-Algorithms.png)
+
+Underlying idea is to identify a ++**generalized or approximated**++ function that maps input to output.  With this function, a prediction model will be formed to predict output for new data with some accuracy.
 ![](https://blogs.nvidia.com/wp-content/uploads/2018/07/Supervised_machine_learning_in_a_nutshell.svg_-672x210.png)
 
+When to use: To analyse a fully labelled (the value to be predicated for new input) data set
+
 ## Unsupervised
+On the other hand, unsupervised learning does not use output data. It learns from input data is not labeled and does not have a known result. The goal is to organize data by similarity by a mathematical process to ++**deducing structures**++ present in the input data 
 ![](https://qph.fs.quoracdn.net/main-qimg-227a03cf243a2015aa98a03fc3976860.webp)
+
+When to use: To pre-process the data, during the exploratory analysis or to pre-train supervised learning algorithms.
+
 ## Semi-Supervised
+A combination of both Supervised/Unsupervised, will learn from a dataset with both labeled and unlabeled data. 
 ![](https://qph.fs.quoracdn.net/main-qimg-6beb8f31e7f5af6434a7fc7e57d37c75.webp)
+
+One of part of algorithm, called the generator, tries to create new data points that mimic the training data. The other part, the discriminator, pulls in these newly generated data and evaluates whether they are part of the training data or fakes. The networks improve in a positive feedback loop — as the discriminator gets better at separating the fakes from the originals, the generator improves its ability to create convincing fakes.
+![](https://blogs.nvidia.com/wp-content/uploads/2018/07/GANgraphic-672x248.png)
+
+When to use: This method is particularly useful when extracting relevant features from the data is difficult, and labeling examples is a time-intensive task for experts.
 
 ## Reinforced
 We use cues to train a dog to perform certain tasks and reward the dog for its action
@@ -22,6 +36,8 @@ We use cues to train a dog to perform certain tasks and reward the dog for its a
 Reinforcement learning operates on the same principle, AI agents (Mouse) are attempting to find the optimal way to accomplish a particular goal (finding nearest route to cheese), or improve performance on a specific task. As the agent takes action that goes toward the goal, it receives a reward. The overall aim: predict the best next step to take to earn the biggest final reward.
 
 ![](https://cdn-images-1.medium.com/max/1200/1*4u2GtNnMa9xso1WkLh7hVA.png)
+
+When to use: ??
 
 References:
 1. [Nvidia Blog](https://blogs.nvidia.com/blog/2018/08/02/supervised-unsupervised-learning/)
