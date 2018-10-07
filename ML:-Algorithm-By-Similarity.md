@@ -38,3 +38,24 @@ The most popular regularisation algorithms are:
 * Least Absolute Shrinkage and Selection Operator (LASSO)
 * Elastic Net
 * Least-Angle Regression (LARS)
+
+# Decision Tree 
+![](https://d2h0cx97tjks2p.cloudfront.net/blogs/wp-content/uploads/Decision-Tree-Algorithms.png)
+
+The aim of these algorithms is to build tree-like model of decisions by recursively splitting training data into subsets based on feature (attribute) values. In this decision tree, each node represents a feature(attribute) where the data is split, each link(branch) represents a decision(rule) and each leaf represents a decision or an outcome(categorical or continues value).  
+
+a) How to pick first attribute to start the split & b) When to stop the split are depends on specific algorithm 
+
+Reference:
+* [Becominghuman.ai](https://becominghuman.ai/decision-trees-in-machine-learning-f362b296594a)
+* [Xoriant](https://www.xoriant.com/blog/product-engineering/decision-trees-machine-learning-algorithm.html)
+
+The most popular decision tree algorithms are:
+* [Classification and Regression Tree (CART)](https://towardsdatascience.com/decision-trees-in-machine-learning-641b9c4e8052)
+* Iterative Dichotomiser 3 (ID3)
+* C4.5 and C5.0 (different versions of a powerful approach)
+* Chi-squared Automatic Interaction Detection (CHAID)
+* Decision Stump
+* M5
+* Conditional Decision Trees
+
