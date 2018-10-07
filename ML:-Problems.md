@@ -15,7 +15,9 @@ The above problems can be grouped depending on its end goal
 
 ## **Classification**: 
 Data is labelled meaning it is assigned a class, for example given a mail is spam/non-spam or a transaction is fraud/non-fraud. The goal of model is to assign labels to new unlabelled pieces of data. This can be thought of as a discrimination problem, modelling the differences or similarities between groups.
-## **Regression**: (Not talking about Regression Algorithms)
+## **Regression**: 
+** **Alert:** ** _Regression Algorithms are different_ from Regression Problems
+
 Technically, it is a classification, however data is labelled with a real value (think floating point) or continuous value rather then a label. Examples analysing time series data like the price of a stock over time or predicting house price for a given constraint, The decision being modelled is what value to predict for new unpredicted data.
 ## **Clustering**: 
 Data is not labelled, but can be divided into groups based on similarity and other measures of natural structure in the data. An example would be organising pictures by faces without names, where the human user has to assign names to groups, like Google group photos by recognising similar faces and ask you to tag
