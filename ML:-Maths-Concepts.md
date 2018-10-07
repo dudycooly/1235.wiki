@@ -1,8 +1,10 @@
-* [Calculus](http://mystudent.us/get/calculus-1-master/)
-* [Probability](http://mystudent.us/get/intuitive-introduction-probability/)
-Machine learning methods are often described in the language of probability and there are methods that directly employ probability theories such as Bayes’ Theorem.
-* [Statistics](http://mystudent.us/get/statistics-amsterdam-university-statistics/)
-Statistics helps ML algorithm by answering question: "What does data mean ?". ML adopts statistical modelling methods and improve it further to create its own model.
-In machine learning, whatever we refer as  **target, feature and feature creation**  are  nothing but **dependent variable, variable and transformation** in statistics respectively
+# [Calculus](http://mystudent.us/get/calculus-1-master/)
 
-* [Algebra](http://mystudent.us/get/algebra-1-2-3-intermediate-college-level/)
+# [Probability](http://mystudent.us/get/intuitive-introduction-probability/)
+Machine learning methods are often described in the language of probability and there are methods that directly employ probability theories such as Bayes’ Theorem.
+
+# [Statistics](http://mystudent.us/get/statistics-amsterdam-university-statistics/)
+Statistics helps ML algorithm by answering question: "What does data mean ?". ML adopts statistical modelling methods and improve it further to create its own model.
+
+In ML, whatever we refer as  _**target, feature and feature creation**_  are  nothing but _**dependent variable, variable and transformation**_ in statistics respectively
+# [Algebra](http://mystudent.us/get/algebra-1-2-3-intermediate-college-level/)
