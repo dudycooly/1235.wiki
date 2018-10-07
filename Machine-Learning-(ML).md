@@ -4,6 +4,7 @@ This ability helps to solve a problem, that was solved by traditional software a
 
 ML solves these problems quicker than human/traditional algorithm (**FAST**),with less human effort (**Automated**) but with better **Accuracy**. They **SCALE** well and adopts for unexpected inputs
 
+Recent developements in this field is a game changer for AI and [Data Science](https://github.com/dudycooly/Glossory/wiki/Data-Science)
 # [ML Problems & Types](https://github.com/dudycooly/Glossory/wiki/ML:-Problem-Types) 
 ![](https://cdn-images-1.medium.com/max/1400/1*tEo4x2-2iOZcnhSF13rUTA.png)
 # Trending...
