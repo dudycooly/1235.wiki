@@ -4,13 +4,18 @@ So, ML model is the result the learning process of a ML alogrithm, is the “pro
 
 ML algorithms can be grouped either by its [learning style](https://github.com/dudycooly/Glossory/wiki/ML:-Algorithm-Learning-Styles) or [function/form](https://github.com/dudycooly/Glossory/wiki/ML:-Algorithm-By-Function) in way it creates the model
 
-Most used machine learning algorithms
-* Support vector machine
-* Random forest
-* Logistic regression
-* k-means clustering
-* Linear regression
-* Decision tree
+# [Must learn algorithms for 2018](http://bigdata-madesimple.com/10-machine-learning-algorithms-know-2018/)
 
-# [Must learn for 2018](http://bigdata-madesimple.com/10-machine-learning-algorithms-know-2018/)
+* Decision tree
+* Random forest
+* Linear Regression
+* Logistic regression
+* Support vector machine
+* Naive Bayes
+* k-NearestNeighbor
+* k-means
+* Adaboost
+* Neural network
+* Markov
+
 
