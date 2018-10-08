@@ -46,7 +46,7 @@ The aim of these algorithms is to build tree-like model of decisions by recursiv
 
 a) How to pick first attribute to start the split & b) When to stop the split are depends on specific algorithm 
 
-Reference:
+**Reference**:
 * [Becominghuman.ai](https://becominghuman.ai/decision-trees-in-machine-learning-f362b296594a)
 * [Xoriant](https://www.xoriant.com/blog/product-engineering/decision-trees-machine-learning-algorithm.html)
 
@@ -59,3 +59,31 @@ The most popular decision tree algorithms are:
 * M5
 * Conditional Decision Trees
 
+# Bayesian 
+![](https://d2h0cx97tjks2p.cloudfront.net/blogs/wp-content/uploads/Bayesian-Algorithms.png)
+Bayesian methods are those that explicitly apply Bayes’ Theorem for problems such as classification and regression.
+
+The most popular Bayesian algorithms are:
+
+* Naive Bayes
+* Gaussian Naive Bayes
+* Multinomial Naive Bayes
+* Averaged One-Dependence Estimators (AODE)
+* Bayesian Belief Network (BBN)
+* Bayesian Network (BN)
+
+
+===
+most used machine learning algorithms
+Support vector machine
+Support vector machine
+Random forest
+Random forest
+Logistic regression
+Logistic regression
+Decision tree
+Decision tree
+k-means clustering
+k‑means clustering
+Linear regression
+Linear regression
