@@ -1,4 +1,4 @@
-A machine learning algorithm is the process that does the learning and **creates a model** to address [problem](https://github.com/dudycooly/Glossory/wiki/ML:-Problems#problems)
+A machine learning algorithm is the process that does the learning and **creates a model** to address a [ML problem](https://github.com/dudycooly/Glossory/wiki/ML:-Problems#problems)
 
 So, ML model is the result the learning process of a ML alogrithm, is the “program” that is saved after training, later loaded and used to make predictions on new data. e.g a) The coefficients from a linear regression, b) The weights and structure of an artificial neural network, c) The decision trees from a random forest.
 
