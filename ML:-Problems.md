@@ -35,7 +35,8 @@ e.g
 
 ## **Regression**: 
 ** **Alert:** ** _Regression Algorithms are different_ from Regression Problems
-Prediction on a continuous scale using **_data which are mapped to those real values (think floating point) or continuous value rather than discrete values_**
+
+Here prediction is on a continuous scale using **_data which are mapped to those real values (think floating point) or continuous value rather than discrete values_**
 
 e.g. 
 1. predicting the stock price of a company 
