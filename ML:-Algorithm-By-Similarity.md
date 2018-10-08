@@ -73,17 +73,10 @@ The most popular Bayesian algorithms are:
 * Bayesian Network (BN)
 
 
-===
-most used machine learning algorithms
-Support vector machine
-Support vector machine
-Random forest
-Random forest
-Logistic regression
-Logistic regression
-Decision tree
-Decision tree
-k-means clustering
-k‑means clustering
-Linear regression
-Linear regression
+Most used machine learning algorithms
+* Support vector machine
+* Random forest
+* Logistic regression
+* k-means clustering
+* Linear regression
+* Decision tree
