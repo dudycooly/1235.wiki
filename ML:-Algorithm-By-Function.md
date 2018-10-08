@@ -74,6 +74,7 @@ The most popular Bayesian algorithms are:
 * Bayesian Network (BN)
 
 # Clustering
+![](https://3qeqpr26caki16dnhd19sv6by6v-wpengine.netdna-ssl.com/wp-content/uploads/2013/11/Clustering-Algorithms.png)
 Clustering, like regression, describes the class of problem and the class of methods.
 The Clustering methods are organized by the modeling approaches such as centroid-based and hierarchal. All methods are concerned with using the inherent structures in the data. That is a need to best organize the data into groups of maximum commonality.
 The most popular clustering algorithms are:
@@ -82,6 +83,78 @@ The most popular clustering algorithms are:
 * Expectation Maximisation (EM)
 * Hierarchical Clustering
 
+# Association Rule Learning:
+![](https://3qeqpr26caki16dnhd19sv6by6v-wpengine.netdna-ssl.com/wp-content/uploads/2013/11/Assoication-Rule-Learning-Algorithms.png)
+Association rule learning methods extract rules that best explain observed relationships between variables in data.
+These rules can discover important and commercially useful associations in large multidimensional datasets that can be exploited by an organization.
+
+The most popular association rule learning algorithms are:
+* Apriori algorithm
+* Eclat algorithm
+
+# Artificial Neural Networks (ANN)
+![](https://3qeqpr26caki16dnhd19sv6by6v-wpengine.netdna-ssl.com/wp-content/uploads/2013/11/Artificial-Neural-Network-Algorithms.png)
+These are models that are inspired by the structure and/or [function of biological neural networks](https://data-flair.training/blogs/artificial-neural-network/)
+
+They are a class of pattern matching commonly used for regression and classification problems. However its enormous subfield comprised of hundreds of algorithms and variations for all manner of problem types
+
+e.g
+* Perceptron
+* Back-Propagation
+* Hopfield Network
+* Radial Basis Function Network (RBFN)
+
+
+# Deep Learning Algorithms
+![](https://d2h0cx97tjks2p.cloudfront.net/blogs/wp-content/uploads/Deep-Learning-Algorithms.png)
+[Deep Learning](https://data-flair.training/blogs/deep-learning/) methods are a modern update to Artificial Neural Networks that exploit abundant cheap computation.
+They are concerned with building much larger and more complex neural networks. Many methods are concerned with semi-supervised learning problems where large datasets contain very little labeled data.
+
+e.g
+* Deep Boltzmann Machine (DBM)
+* Deep Belief Networks (DBN)
+* Convolutional Neural Network (CNN)
+* Stacked Auto-Encoders
+
+# Dimensionality Reduction:
+![](https://d2h0cx97tjks2p.cloudfront.net/blogs/wp-content/uploads/Dimensional-Reduction-Algorithms.png)
+
+Like clustering methods, dimensionality reduction seek and exploit the inherent structure in the data, but in this case in an unsupervised manner or order to summarize or describe data using less information.
+
+This can be useful to visualize dimensional data or to simplify data which can then be used in a supervised learning method. Many of these methods can be adapted for use in classification and regression.
+
+e.g
+* Principal Component Analysis (PCA)
+* Principal Component Regression (PCR)
+* Partial Least Squares Regression (PLSR)
+* Sammon Mapping
+* Multidimensional Scaling (MDS)
+* Projection Pursuit
+* Linear Discriminant Analysis (LDA)
+* Mixture Discriminant Analysis (MDA)
+* Quadratic Discriminant Analysis (QDA)
+* Flexible Discriminant Analysis (FDA)
+
+
+# Ensemble:
+![](https://3qeqpr26caki16dnhd19sv6by6v-wpengine.netdna-ssl.com/wp-content/uploads/2013/11/Ensemble-Algorithms.png)
+Basically, these are models composed of weaker models that are independently trained and whose predictions are combined in some way to make the overall prediction.
+
+Much effort is put into what types of weak learners to combine and the ways in which to combine them. This is a very powerful class of techniques and as such is very popular.
+* Boosting
+* Bootstrapped Aggregation (Bagging)
+* AdaBoost
+* Stacked Generalization (blending)
+* Gradient Boosting Machines (GBM)
+* Gradient Boosted Regression Trees (GBRT)
+* Random Forest
+
+
+Few algorithms won't fit under just one of those categories listed above but a couple of them. For example, Support Vector Machines can be Regression or Classification 
+
+Some are more fined tuned version of one of the above algorithms to meet a specific domain e.g Natural Language Processing (NLP)
+
+Hence it is not an exhaustive list but a good list to classify common ML algorithms by the way it function
 
 # Reference:
 * [Data Flair](https://data-flair.training/blogs/machine-learning-algorithm/)
