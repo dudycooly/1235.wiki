@@ -1,5 +1,6 @@
-# Regression
+![](https://s3.amazonaws.com/MLMastery/MachineLearningAlgorithms.png?__s=qobtooysrpsrn4vjpyom)
 
+# Regression
 In Statistics, Regression is defined as **_"a measure of the relation between the mean value of one variable (e.g. output) and corresponding values of other variables (e.g. time and cost)."_**
 
 Hence these algorithms is concerned with modelling the relationship between variables that is iteratively refined using a _measure of error_ in the predictions made by the model.
@@ -72,11 +73,18 @@ The most popular Bayesian algorithms are:
 * Bayesian Belief Network (BBN)
 * Bayesian Network (BN)
 
+# Clustering
+Clustering, like regression, describes the class of problem and the class of methods.
+The Clustering methods are organized by the modeling approaches such as centroid-based and hierarchal. All methods are concerned with using the inherent structures in the data. That is a need to best organize the data into groups of maximum commonality.
+The most popular clustering algorithms are:
+* k-Means
+* k-Medians
+* Expectation Maximisation (EM)
+* Hierarchical Clustering
 
-Most used machine learning algorithms
-* Support vector machine
-* Random forest
-* Logistic regression
-* k-means clustering
-* Linear regression
-* Decision tree
+
+# Reference:
+* [Data Flair](https://data-flair.training/blogs/machine-learning-algorithm/)
+* [MachinlearningMastery](https://machinelearningmastery.com/a-tour-of-machine-learning-algorithms/)
+
+
