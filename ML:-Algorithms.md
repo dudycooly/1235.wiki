@@ -2,7 +2,7 @@ A machine learning algorithm is the process that does the learning and **creates
 
 So, ML model is the result the learning process of a ML alogrithm, is the “program” that is saved after training, later loaded and used to make predictions on new data. e.g a) The coefficients from a linear regression, b) The weights and structure of an artificial neural network, c) The decision trees from a random forest.
 
-ML algorithms can be grouped either by its learning style or similarities in way it creates the model
+ML algorithms can be grouped either by its [learning style](https://github.com/dudycooly/Glossory/wiki/ML:-Algorithm-Learning-Styles) or [function/form](https://github.com/dudycooly/Glossory/wiki/ML:-Algorithm-By-Function) in way it creates the model
 
 Most used machine learning algorithms
 * Support vector machine
