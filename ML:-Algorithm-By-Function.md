@@ -149,7 +149,7 @@ Much effort is put into what types of weak learners to combine and the ways in w
 * Gradient Boosted Regression Trees (GBRT)
 * Random Forest
 
-
+#  Conclusion
 Few algorithms won't fit under just one of those categories listed above but a couple of them. For example, Support Vector Machines can be Regression or Classification 
 
 Some are more fined tuned version of one of the above algorithms to meet a specific domain e.g Natural Language Processing (NLP)
