@@ -1,16 +1,23 @@
 Linear Regression assumes that the relationship between two variables x and y can be modelled by a straight line
 
-![](https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-course-photos.s3.amazonaws.com/31/f472a0f4e511e5bd5a676c192d8462/modeling_and_linear_regression.png?auto=format%2Ccompress&dpr=1&w=80&h=80&fit=fill&bg=FFF)
+![](https://study.com/cimages/multimages/16/example_plot_1.png)
 
-The equation of such a regression line is ![](http://chart.apis.google.com/chart?cht=tx&chl=y={\beta_1x_1%2B\beta_0%2Bd}) where
-* ![](http://chart.apis.google.com/chart?cht=tx&chl=\beta_1) is **slope**
-* ![](http://chart.apis.google.com/chart?cht=tx&chl=\beta_0) is **intercept**
-* d (or sometime referred as ![](http://chart.apis.google.com/chart?cht=tx&chl=\epsilon)) is **residual** or deviation of predicted value from actual value i.e
-![](http://chart.apis.google.com/chart?cht=tx&chl=d=y_i-y)
+The equation of such a regression line is
 
-Using this line equation, we should be able to predict value of y for any given value of x within in the range. As you might have noticed, it is not possible for regression line to fit all our data points. Hence, the aim of this algorithm is finding a line that fits most of the points if not all  (i.e Best Fit Line)by **reducing the residuals**
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlu8P5kKUtyDRiR0yb7O7xGJwOyQJVdm2vE5IJR3FW6wx-bgQ8Yw)
 
-There are ways to find the optimal points which would give lowest residuals
+Using this line equation, we should be able to predict value of y for any given value of x within in the range. 
+
+As you might have noticed, it is not possible for regression line to fit all our data points. Hence, the aim of this algorithm is finding a line that fits most of the points if not all  (i.e Best Fit Line)by **reducing the residuals**
+
+By ignoring random error 'e' for a moment, the above formula is nothing but a linear regression line formula
+![](https://www.wired.com/images_blogs/wiredscience/2011/01/LaTeXiT-1-111.jpg)
+
+where  
+* ![](http://chart.apis.google.com/chart?cht=tx&chl=\beta_1) is **slope m**
+* ![](http://chart.apis.google.com/chart?cht=tx&chl=\beta_0) is **intercept b**
+
+There are ways to find the optimal value of m & b which would give lowest residuals
 1. Minimize sum of abs value of residuals
 2. Minimize sum of squared residuals (is most preferred)
 
@@ -32,15 +39,38 @@ The partial derivatives would give them
 ![](https://www.wired.com/images_blogs/wiredscience/2011/01/LaTeXiT-1-14.jpg)
 ![](https://www.wired.com/images_blogs/wiredscience/2011/01/LaTeXiT-1-16.jpg)
 
+
 ii) **minimising** (In algebraic term, setting to zero) these partial derivatives we would get intercept (b) and slope (m) as follows:
 
 ![](https://www.wired.com/images_blogs/wiredscience/2011/01/LaTeXiT-1-20.jpg)
 
-This is called **least squared line**
+this can be written as 
 
-If we are able to compute (using pandas) standard deviation and correlation co-efficient (R), the slope can be worked out as follows
-![](http://chart.apis.google.com/chart?cht=tx&chl=\beta_1=\frac{\sigma_y}{\sigma_x}R) 
+![](http://chart.apis.google.com/chart?cht=tx&chl=b=\frac{\sum{y}}{n}-\frac{m\sum{x}}{n})
 
+![](http://chart.apis.google.com/chart?cht=tx&chl=m=\frac{n\sum{xy}-\sum{x}\sum{y}}{n\sum{x^{2}}-(\sum{x})^{2}})
+
+Now substituting ![](http://chart.apis.google.com/chart?cht=tx&chl=\frac{\sum{x}}{n}=\bar{X}) to get rid of sum symbol
+
+![](http://chart.apis.google.com/chart?cht=tx&chl=b=\bar{y}-m\bar{x})
+
+![](http://chart.apis.google.com/chart?cht=tx&chl=m=\frac{n.n.\bar{xy}-n\bar{x}n\bar{y}}{n.n.\bar{x^{2}}-(n\bar{x})^{2}}=\frac{\bar{xy}-\bar{x}.\bar{y}}{\bar{x^{2}}-(\bar{x})^{2}})
+
+If we are able to compute (using pandas) standard deviation and correlation co-efficient (R), the slope can also be worked out as follows
+![](http://chart.apis.google.com/chart?cht=tx&chl=\m=\frac{\sigma_y}{\sigma_x}R) 
+
+The best fit line obtained using those values is also called as **least squared line**
+
+References:
+* [W.I.R.E.D](https://www.wired.com/2011/01/linear-regression-by-hand/)
+* [Econhelp](https://www.youtube.com/watch?v=Ijd1PLmThsU)
+* [sentdex video](https://www.youtube.com/watch?v=SvmueyhSkgQ&index=8&list=PLQVvvaa0QuDfKTOs3Keq_kaG2P55YRn5v)
+
+
+
+Linear Regression may not fit for distribution for data without any relation
+![](https://study.com/cimages/multimages/16/explot2_second.png)
+ 
 Check whether we can use Linear Regression on a given dataset by analysing
 
 0. Linearity
