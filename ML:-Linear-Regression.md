@@ -1,6 +1,6 @@
 Linear Regression is a statistical analysis for predicting the value of a quantitative variable. Based on a set of independent variables, we try to estimate the magnitude of a dependent variable which is the outcome variable.
 
-In general, ML **analyse the relation** between a response variable (variable to be predicted) say y and predictor (variable that affects the value of response variable) x and **creates a model with a mapping function** between them
+In general, ML **analyse the relation** between a response/dependent variable (variable to be predicted) say y and predictor/independent (variable that affects the value of response variable) x and **creates a model with a mapping function** between them
 
 y = f(x)
 
@@ -13,17 +13,13 @@ The equation of such a line is
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlu8P5kKUtyDRiR0yb7O7xGJwOyQJVdm2vE5IJR3FW6wx-bgQ8Yw)
 
 Using this equation, we should be able to predict value of y for any given value of x within in the range. 
+We just need values for those coefficients
 
-However not all data points are falling on regression line  
+If you notice not all data points are falling on regression line  
 
 ![](https://i0.wp.com/statisticsbyjim.com/wp-content/uploads/2017/04/residuals.png?resize=300%2C186)
 
 The vertical lines between the data points and regression line are illustrating the deviation of predicated value from the actual value. This is called residual which makes up *most of* random error in the equation
-
-Now the begging question is, 
-> How do you find the regression line that fits most of the points if not all?
-
-Such a line is called **Best Fit** line and the process is called fitting
 
 Let us assume **Best Fit** fits all the points without any residual, then equation above can be treated as normal linear equation
 
@@ -31,17 +27,27 @@ y = mx +b
 
 where
 
-![](http://chart.apis.google.com/chart?cht=tx&chl=\beta_0) is intercept "b"
+βo is intercept "b"
 
-![](http://chart.apis.google.com/chart?cht=tx&chl=\beta_1) is slope "m"
- 
+β1 is slope "m"
 
+However Error is an inevitable part of the prediction-making process. No matter how powerful the algorithm we choose, there will always remain an (∈) irreducible error 
+
+We can't completely eliminate the (∈) error term, but we can still try to reduce it to the lowest.
+Such a regression line with lowest residual is called **Best Fit** line and the process is called fitting
 
 There are different fitting methods 
 
-1. "???" minimize the sum of abs value of residuals
+* Ordinary Least Square (OLS)
+* Generalized Least Square
+* Percentage Least Square
+* Total Least Squares
+* Least absolute deviation
+* and many more.
 
-1. "Least squares" tries to minimize the sum of squares (is most preferred) between two sets of points, or between a set of points and a curve. (LR using this technique is called "ordinary least squares" regression)
+Let us use the most preferred technique for regression i.e Ordinary Least Square (OLS).
+
+Conceptually, OLS technique tries to reduce the sum of squared errors ∑[Actual(y) - Predicted(y')]² by finding the best possible value of regression coefficients (β0 or b, β1 or m).
 
 ie.
 ![](https://www.wired.com/images_blogs/wiredscience/2011/01/LaTeXiT-1-9.jpg)
