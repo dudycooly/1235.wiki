@@ -1,14 +1,21 @@
-Linear Regression assumes that the relationship between two variables x and y can be modelled by a straight line
+In general, ML creates a model by analysing relation between two variables (x and y for input and output respectively) and mapping them by a function
 
-![](https://study.com/cimages/multimages/16/example_plot_1.png)
+y = f(x)
 
-The equation of such a regression line is
+Linear Regression assumes that this mapping p between two variables x and y can be modelled by a straight line
+
+![](https://qph.fs.quoracdn.net/main-qimg-82a2512d1942859d81dcaf5db6c5be48)
+
+The equation of such a line is
 
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlu8P5kKUtyDRiR0yb7O7xGJwOyQJVdm2vE5IJR3FW6wx-bgQ8Yw)
 
-Using this line equation, we should be able to predict value of y for any given value of x within in the range. 
+Using this equation, we should be able to predict value of y for any given value of x within in the range. 
+As you might have noticed, it is not possible for regression line to fit all our data points. 
 
-As you might have noticed, it is not possible for regression line to fit all our data points. Hence, the aim of this algorithm is finding a line that fits most of the points if not all  (i.e Best Fit Line)by **reducing the residuals**
+![](https://qph.fs.quoracdn.net/main-qimg-25734e267f1ff40a0db5b43ee390d1c4)
+
+Hence, the aim of this algorithm is finding a line that fits most of the points if not all  (i.e Best Fit Line)by **reducing the residuals**
 
 By ignoring random error 'e' for a moment, the above formula is nothing but a linear regression line formula
 ![](https://www.wired.com/images_blogs/wiredscience/2011/01/LaTeXiT-1-111.jpg)
