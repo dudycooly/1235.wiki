@@ -2,7 +2,7 @@ Linear Regression is a statistical analysis for predicting the value of a quanti
 
 In general, ML **analyse the relation** between a response/dependent variable (variable to be predicted) say y and predictor/independent (variable that affects the value of response variable) x and **creates a model with a mapping function** between them
 
-y = f(x)
+`y = f(x)`
 
 This Linear Regression algorithm works on philosophy the mapping between two variables x and y can be modelled by a straight line
 
@@ -23,7 +23,7 @@ The vertical lines between the data points and regression line are illustrating 
 
 Let us assume **Best Fit** fits all the points without any residual, then equation above can be treated as normal linear equation
 
-y = mx +b
+`y = mx +b`
 
 where
 
@@ -90,12 +90,32 @@ The slope can also be worked out as follows if correlation coefficient (R) and S
 
 ![](http://chart.apis.google.com/chart?cht=tx&chl=m=\frac{SD_y}{SD_x}.R) 
 
-The best fit line obtained using those values is also called as **least squared line**
+The best fit line obtained using those values is also called as **OLS regression line**
 
-References:
-* [W.I.R.E.D](https://www.wired.com/2011/01/linear-regression-by-hand/)
-* [Econhelp](https://www.youtube.com/watch?v=Ijd1PLmThsU)
-* [sentdex video](https://www.youtube.com/watch?v=SvmueyhSkgQ&index=8&list=PLQVvvaa0QuDfKTOs3Keq_kaG2P55YRn5v)
+One last thing, answering the question, how accurate our best fit line is? 
+
+In OLS, the error estimates can be divided into three parts:
+
+* Residual Sum of Squares (RSS) - ∑[Actual(y) - Predicted(y)]²
+* Explained Sum of Squares (ESS) - ∑[Predicted(y) - Mean(ymean)]²
+* Total Sum of Squares (TSS) - ∑[Actual(y) - Mean(ymean)]²
+
+![](http://blog.hackerearth.com/wp-content/uploads/2016/12/anat.png)
+
+
+Following are some metrics you can use to evaluate your regression model. However these metrics can have different values based on the type of data. Hence, we need to be extremely careful while interpreting regression analysis.
+
+* R Square (Coefficient of Determination) - tells us the amount of variance explained by the independent variables in the model. Using these error terms defined above we can calculate Coefficient of Determination (R²) as follows
+`R² = 1 - (SSE/TSS)`
+R² metric It ranges between 0 and 1. Usually, higher values are desirable but it rests on the data quality and domain. For example, if the data is noisy, you'd be happy to accept a model at low R² values. But it's a good practice to consider adjusted R² than R² to determine model fit.
+* Adjusted R²- The problem with R² is that it keeps on increasing as you increase the number of variables, regardless of the fact that the new variable is actually adding new information to the model. To overcome that, we use adjusted R² which doesn't increase (stays same or decrease) unless the newly added variable is truly useful.
+* F Statistics - It evaluates the overall significance of the model. It is the ratio of explained variance by the model by unexplained variance. It compares the full model with an intercept only (no predictors) model. Its value can range between zero and any arbitrary large number. Naturally, higher the F statistics, better the model.
+* RMSE / MSE / MAE - Error metric is the crucial evaluation number we must check. Since all these are errors, lower the number, better the model. Let's look at them one by one:
+* MSE - This is mean squared error. It tends to amplify the impact of outliers on the model's accuracy. For example, suppose the actual y is 10 and predictive y is 30, the resultant MSE would be (30-10)² = 400.
+* MAE - This is mean absolute error. It is robust against the effect of outliers. Using the previous example, the resultant MAE would be (30-10) = 20
+* RMSE - This is root mean square error. It is interpreted as how far on an average, the residuals are from zero. It nullifies squared effect of MSE by square root and provides the result in original units as data. Here, the resultant RMSE would be √(30-10)² = 20. Don't get baffled when you see the same value of MAE and RMSE. Usually, we calculate these numbers after summing overall values (actual - predicted) from the data.
+
+
 
 
 
@@ -109,3 +129,11 @@ So before settling down on Linear Regression, ensure dataset satisfies following
 3. Homoscedasticity (Variability is constant for the entire range or distribution of residuals has to be described by the classic bell curve of the same width and heigh everywhere along the X axes).
 
 https://gallery.shinyapps.io/slr_diag/
+
+
+References:
+* [W.I.R.E.D](https://www.wired.com/2011/01/linear-regression-by-hand/)
+* [Econhelp](https://www.youtube.com/watch?v=Ijd1PLmThsU)
+* [sentdex video](https://www.youtube.com/watch?v=SvmueyhSkgQ&index=8&list=PLQVvvaa0QuDfKTOs3Keq_kaG2P55YRn5v)
+* [hackerearth](https://www.hackerearth.com/fr/practice/machine-learning/machine-learning-algorithms/beginners-guide-regression-analysis-plot-interpretations/tutorial/)
+
