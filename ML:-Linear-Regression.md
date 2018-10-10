@@ -71,8 +71,7 @@ References:
 Linear Regression may not fit for distribution for data without any relation
 ![](https://study.com/cimages/multimages/16/explot2_second.png)
  
-Check whether we can use Linear Regression on a given dataset by analysing
-
+So before settling down on Linear Regression, ensure dataset satisfies following conditions
 0. Linearity
 1. Nearly Normal Distribution of Residual Values 
 2. Extrapolation (Insufficient Data)
