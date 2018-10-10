@@ -1,8 +1,10 @@
-In general, ML creates a model by analysing relation between two variables (x and y for input and output respectively) and mapping them by a function
+Linear Regression is a statistical analysis for predicting the value of a quantitative variable. Based on a set of independent variables, we try to estimate the magnitude of a dependent variable which is the outcome variable.
+
+In general, ML **analyse the relation** between a response variable (variable to be predicted) say y and predictor (variable that affects the value of response variable) x and **creates a model with a mapping function** between them
 
 y = f(x)
 
-Linear Regression assumes that this mapping p between two variables x and y can be modelled by a straight line
+This Linear Regression algorithm works on philosophy the mapping between two variables x and y can be modelled by a straight line
 
 ![](https://qph.fs.quoracdn.net/main-qimg-82a2512d1942859d81dcaf5db6c5be48)
 
@@ -11,22 +13,35 @@ The equation of such a line is
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlu8P5kKUtyDRiR0yb7O7xGJwOyQJVdm2vE5IJR3FW6wx-bgQ8Yw)
 
 Using this equation, we should be able to predict value of y for any given value of x within in the range. 
-As you might have noticed, it is not possible for regression line to fit all our data points. 
 
-![](https://qph.fs.quoracdn.net/main-qimg-25734e267f1ff40a0db5b43ee390d1c4)
+However not all data points are falling on regression line  
 
-Hence, the aim of this algorithm is finding a line that fits most of the points if not all  (i.e Best Fit Line)by **reducing the residuals**
+![](https://i0.wp.com/statisticsbyjim.com/wp-content/uploads/2017/04/residuals.png?resize=300%2C186)
 
-By ignoring random error 'e' for a moment, the above formula is nothing but a linear regression line formula
-![](https://www.wired.com/images_blogs/wiredscience/2011/01/LaTeXiT-1-111.jpg)
+The vertical lines between the data points and regression line are illustrating the deviation of predicated value from the actual value. This is called residual which makes up *most of* random error in the equation
 
-where  
-* ![](http://chart.apis.google.com/chart?cht=tx&chl=\beta_1) is **slope m**
-* ![](http://chart.apis.google.com/chart?cht=tx&chl=\beta_0) is **intercept b**
+Now the begging question is, 
+> How do you find the regression line that fits most of the points if not all?
 
-There are ways to find the optimal value of m & b which would give lowest residuals
-1. Minimize sum of abs value of residuals
-2. Minimize sum of squared residuals (is most preferred)
+Such a line is called **Best Fit** line and the process is called fitting
+
+Let us assume **Best Fit** fits all the points without any residual, then equation above can be treated as normal linear equation
+
+y = mx +b
+
+where
+
+![](http://chart.apis.google.com/chart?cht=tx&chl=\beta_0) is intercept "b"
+
+![](http://chart.apis.google.com/chart?cht=tx&chl=\beta_1) is slope "m"
+ 
+
+
+There are different fitting methods 
+
+1. "???" minimize the sum of abs value of residuals
+
+1. "Least squares" tries to minimize the sum of squares (is most preferred) between two sets of points, or between a set of points and a curve. (LR using this technique is called "ordinary least squares" regression)
 
 ie.
 ![](https://www.wired.com/images_blogs/wiredscience/2011/01/LaTeXiT-1-9.jpg)
@@ -36,7 +51,9 @@ where
 By changing different values of m and b, we can obtain S. Plotting those in graph would get something like this
 ![](https://www.wired.com/images_blogs/wiredscience/2011/01/Untitled-3.jpg)
 
-As you notice, after the point where S is minimum, the slope is zero or reversing its direction. This is our point of best fit line
+As you notice, after the point where S is minimum, the slope is zero or reversing its direction. This is our point of best fit line which is represented by optimal values of m and b that we are looking for
+
+![](https://qph.fs.quoracdn.net/main-qimg-25734e267f1ff40a0db5b43ee390d1c4)
 
 To find these points mathematically,
 
@@ -83,6 +100,6 @@ So before settling down on Linear Regression, ensure dataset satisfies following
 0. Linearity
 1. Nearly Normal Distribution of Residual Values 
 2. Extrapolation (Insufficient Data)
-3. Homoscedasticity (Variability is constant for the entire range)
+3. Homoscedasticity (Variability is constant for the entire range or distribution of residuals has to be described by the classic bell curve of the same width and heigh everywhere along the X axes).
 
 https://gallery.shinyapps.io/slr_diag/
