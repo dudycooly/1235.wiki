@@ -56,9 +56,9 @@ Now substituting ![](http://chart.apis.google.com/chart?cht=tx&chl=\frac{\sum{x}
 
 ![](http://chart.apis.google.com/chart?cht=tx&chl=m=\frac{n.n.\bar{xy}-n\bar{x}n\bar{y}}{n.n.\bar{x^{2}}-(n\bar{x})^{2}}=\frac{\bar{xy}-\bar{x}.\bar{y}}{\bar{x^{2}}-(\bar{x})^{2}})
 
-The slope can also be worked out as follows if correlation coefficient (R) is known for the data
+The slope can also be worked out as follows if correlation coefficient (R) and Standard Deviation of X and Y are known for the data
 
-![](http://chart.apis.google.com/chart?cht=tx&chl=m=\frac{\sigma_y}{\sigma_x}R) 
+![](http://chart.apis.google.com/chart?cht=tx&chl=m=\frac{SD_y}{SD_x}.R) 
 
 The best fit line obtained using those values is also called as **least squared line**
 
