@@ -1,3 +1,4 @@
+# Introduction
 Linear Regression is a statistical analysis for predicting the value of a quantitative variable. Based on a set of independent variables, we try to estimate the magnitude of a dependent variable which is the outcome variable.
 
 In general, ML **analyse the relation** between a response/dependent variable (variable to be predicted) say y and predictor/independent (variable that affects the value of response variable) x and **creates a model with a mapping function** between them
@@ -15,6 +16,7 @@ The equation of such a line is
 Using this equation, we should be able to predict value of y for any given value of x within in the range. 
 We just need values for those coefficients
 
+# BestFit
 If you notice not all data points are falling on regression line  
 
 ![](https://i0.wp.com/statisticsbyjim.com/wp-content/uploads/2017/04/residuals.png?resize=300%2C186)
@@ -36,6 +38,7 @@ However Error is an inevitable part of the prediction-making process. No matter 
 We can't completely eliminate the (∈) error term, but we can still try to reduce it to the lowest.
 Such a regression line with lowest residual is called **Best Fit** line and the process is called fitting
 
+# Fitting Methods
 There are different fitting methods 
 
 * Ordinary Least Square (OLS)
@@ -69,7 +72,9 @@ and by using this
 
 The best fit line obtained using those values is also called as **OLS regression line**
 
-One last thing, answering the question, how accurate our best fit line is? 
+### Measuring Accuracy
+
+How accurate is our model? How good is our best fit line ?
 
 In OLS, the error estimates can be divided into three parts:
 
@@ -88,14 +93,11 @@ R² metric It ranges between 0 and 1. Usually, higher values are desirable but i
 * Adjusted R²- The problem with R² is that it keeps on increasing as you increase the number of variables, regardless of the fact that the new variable is actually adding new information to the model. To overcome that, we use adjusted R² which doesn't increase (stays same or decrease) unless the newly added variable is truly useful.
 * F Statistics - It evaluates the overall significance of the model. It is the ratio of explained variance by the model by unexplained variance. It compares the full model with an intercept only (no predictors) model. Its value can range between zero and any arbitrary large number. Naturally, higher the F statistics, better the model.
 * RMSE / MSE / MAE - Error metric is the crucial evaluation number we must check. Since all these are errors, lower the number, better the model. Let's look at them one by one:
-* MSE - This is mean squared error. It tends to amplify the impact of outliers on the model's accuracy. For example, suppose the actual y is 10 and predictive y is 30, the resultant MSE would be (30-10)² = 400.
-* MAE - This is mean absolute error. It is robust against the effect of outliers. Using the previous example, the resultant MAE would be (30-10) = 20
-* RMSE - This is root mean square error. It is interpreted as how far on an average, the residuals are from zero. It nullifies squared effect of MSE by square root and provides the result in original units as data. Here, the resultant RMSE would be √(30-10)² = 20. Don't get baffled when you see the same value of MAE and RMSE. Usually, we calculate these numbers after summing overall values (actual - predicted) from the data.
+  * MSE - This is mean squared error. It tends to amplify the impact of outliers on the model's accuracy. For example, suppose the actual y is 10 and predictive y is 30, the resultant MSE would be (30-10)² = 400.
+  * MAE - This is mean absolute error. It is robust against the effect of outliers. Using the previous example, the resultant MAE would be (30-10) = 20
+  * RMSE - This is root mean square error. It is interpreted as how far on an average, the residuals are from zero. It nullifies squared effect of MSE by square root and provides the result in original units as data. Here, the resultant RMSE would be √(30-10)² = 20. Don't get baffled when you see the same value of MAE and RMSE. Usually, we calculate these numbers after summing overall values (actual - predicted) from the data.
 
-
-
-
-
+# Is LR right choice?
 Linear Regression may not fit for distribution for data without any relation
 ![](https://study.com/cimages/multimages/16/explot2_second.png)
  
@@ -108,7 +110,7 @@ So before settling down on Linear Regression, ensure dataset satisfies following
 https://gallery.shinyapps.io/slr_diag/
 
 
-References:
+### References:
 * [W.I.R.E.D](https://www.wired.com/2011/01/linear-regression-by-hand/)
 * [Econhelp](https://www.youtube.com/watch?v=Ijd1PLmThsU)
 * [sentdex video](https://www.youtube.com/watch?v=SvmueyhSkgQ&index=8&list=PLQVvvaa0QuDfKTOs3Keq_kaG2P55YRn5v)
