@@ -45,46 +45,16 @@ There are different fitting methods
 * Least absolute deviation
 * and many more.
 
-Let us use the most preferred technique for regression i.e Ordinary Least Square (OLS).
+Let us use the most preferred technique for regression i.e Ordinary Least Square (OLS)
+Conceptually, OLS technique tries to reduce the sum of squared errors ∑[Actual(y) - Predicted(y')]² by finding the best possible value of regression coefficients (β0 or b, β1 or m). 
 
-Conceptually, OLS technique tries to reduce the sum of squared errors ∑[Actual(y) - Predicted(y')]² by finding the best possible value of regression coefficients (β0 or b, β1 or m).
-
-ie.
-![](https://www.wired.com/images_blogs/wiredscience/2011/01/LaTeXiT-1-9.jpg)
-where
-![](https://www.wired.com/images_blogs/wiredscience/2011/01/LaTeXiT-1-121.jpg)
-
-By changing different values of m and b, we can obtain S. Plotting those in graph would get something like this
-![](https://www.wired.com/images_blogs/wiredscience/2011/01/Untitled-3.jpg)
-
-As you notice, after the point where S is minimum, the slope is zero or reversing its direction. This is our point of best fit line which is represented by optimal values of m and b that we are looking for
-
-![](https://qph.fs.quoracdn.net/main-qimg-25734e267f1ff40a0db5b43ee390d1c4)
-
-To find these points mathematically,
-
-i) we need to find **rate of change S** with respect to m and b individually
-The partial derivatives would give them
-
-![](https://www.wired.com/images_blogs/wiredscience/2011/01/LaTeXiT-1-14.jpg)
-![](https://www.wired.com/images_blogs/wiredscience/2011/01/LaTeXiT-1-16.jpg)
-
-
-ii) **minimising** (In algebraic term, setting to zero) these partial derivatives we would get intercept (b) and slope (m) as follows:
-
-![](https://www.wired.com/images_blogs/wiredscience/2011/01/LaTeXiT-1-20.jpg)
-
-this can be written as 
-
-![](http://chart.apis.google.com/chart?cht=tx&chl=b=\frac{\sum{y}}{n}-\frac{m\sum{x}}{n})
-
-![](http://chart.apis.google.com/chart?cht=tx&chl=m=\frac{n\sum{xy}-\sum{x}\sum{y}}{n\sum{x^{2}}-(\sum{x})^{2}})
-
-Now substituting ![](http://chart.apis.google.com/chart?cht=tx&chl=\frac{\sum{x}}{n}=\bar{X}) to get rid of sum symbol
+OLS formula for m and b are given as 
 
 ![](http://chart.apis.google.com/chart?cht=tx&chl=b=\bar{y}-m\bar{x})
 
-![](http://chart.apis.google.com/chart?cht=tx&chl=m=\frac{n.n.\bar{xy}-n\bar{x}n\bar{y}}{n.n.\bar{x^{2}}-(n\bar{x})^{2}}=\frac{\bar{xy}-\bar{x}.\bar{y}}{\bar{x^{2}}-(\bar{x})^{2}})
+![](http://chart.apis.google.com/chart?cht=tx&chl=m=\frac{\bar{x}.\bar{y}-\bar{xy}}{(\bar{x})^{2}-\bar{x^{2}}})
+
+The workout of these formulas can be viewed here on this [Khan Academy video](https://www.khanacademy.org/math/statistics-probability/describing-relationships-quantitative-data/more-on-regression/v/proof-part-4-minimizing-squared-error-to-regression-line)
 
 The slope can also be worked out as follows if correlation coefficient (R) and Standard Deviation of X and Y are known for the data
 
@@ -96,7 +66,7 @@ One last thing, answering the question, how accurate our best fit line is?
 
 In OLS, the error estimates can be divided into three parts:
 
-* Residual Sum of Squares (RSS) - ∑[Actual(y) - Predicted(y)]²
+* Residual Sum of Squares (RSS) or Sum of Squared Errors (SSE) - ∑[Actual(y) - Predicted(y)]²
 * Explained Sum of Squares (ESS) - ∑[Predicted(y) - Mean(ymean)]²
 * Total Sum of Squares (TSS) - ∑[Actual(y) - Mean(ymean)]²
 
@@ -105,7 +75,7 @@ In OLS, the error estimates can be divided into three parts:
 
 Following are some metrics you can use to evaluate your regression model. However these metrics can have different values based on the type of data. Hence, we need to be extremely careful while interpreting regression analysis.
 
-* R Square (Coefficient of Determination) - tells us the amount of variance explained by the independent variables in the model. Using these error terms defined above we can calculate Coefficient of Determination (R²) as follows
+* R Square (Coefficient of Determination) - tells us the amount of variance explained by the independent variables in the model ([Great explanation by Khan Academy](https://www.khanacademy.org/math/statistics-probability/describing-relationships-quantitative-data/modal/v/r-squared-or-coefficient-of-determination)). Using these error terms defined above we can calculate Coefficient of Determination (R²) as follows
 `R² = 1 - (SSE/TSS)`
 R² metric It ranges between 0 and 1. Usually, higher values are desirable but it rests on the data quality and domain. For example, if the data is noisy, you'd be happy to accept a model at low R² values. But it's a good practice to consider adjusted R² than R² to determine model fit.
 * Adjusted R²- The problem with R² is that it keeps on increasing as you increase the number of variables, regardless of the fact that the new variable is actually adding new information to the model. To overcome that, we use adjusted R² which doesn't increase (stays same or decrease) unless the newly added variable is truly useful.
