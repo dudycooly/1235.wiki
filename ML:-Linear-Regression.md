@@ -54,12 +54,18 @@ OLS formula for m and b are given as
 
 ![](http://chart.apis.google.com/chart?cht=tx&chl=m=\frac{\bar{x}.\bar{y}-\bar{xy}}{(\bar{x})^{2}-\bar{x^{2}}})
 
-The workout of these formulas can be viewed here on this [Khan Academy video](https://www.khanacademy.org/math/statistics-probability/describing-relationships-quantitative-data/more-on-regression/v/proof-part-4-minimizing-squared-error-to-regression-line)
+(as explained on this [Khan Academy video](https://www.khanacademy.org/math/statistics-probability/describing-relationships-quantitative-data/more-on-regression/v/proof-part-4-minimizing-squared-error-to-regression-line))
+
+The slope formula can also be rewritten as follows ([as explained on this video](https://www.khanacademy.org/math/statistics-probability/describing-relationships-quantitative-data/modal/v/covariance-and-the-regression-line))
+
+![](http://chart.apis.google.com/chart?cht=tx&chl=m=\frac{covar(x,y)}{covar(x,x)}=\frac{covar(x,y)}{var(x)})
 
 
 The slope can also be worked out as follows if correlation coefficient (R) and Standard Deviation of X and Y are known for the data
 
 ![](http://chart.apis.google.com/chart?cht=tx&chl=m=\frac{SD_y}{SD_x}.R) 
+
+and by using this
 
 The best fit line obtained using those values is also called as **OLS regression line**
 
@@ -107,4 +113,5 @@ References:
 * [Econhelp](https://www.youtube.com/watch?v=Ijd1PLmThsU)
 * [sentdex video](https://www.youtube.com/watch?v=SvmueyhSkgQ&index=8&list=PLQVvvaa0QuDfKTOs3Keq_kaG2P55YRn5v)
 * [hackerearth](https://www.hackerearth.com/fr/practice/machine-learning/machine-learning-algorithms/beginners-guide-regression-analysis-plot-interpretations/tutorial/)
-
+* [statisticsbyJim](http://statisticsbyjim.com/glossary/binary-logistic-regression/)
+* [OpenIntroStats](https://drive.google.com/file/d/0B-DHaDEbiOGkc1RycUtIcUtIelE/view)
