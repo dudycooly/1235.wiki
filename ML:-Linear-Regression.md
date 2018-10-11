@@ -56,6 +56,7 @@ OLS formula for m and b are given as
 
 The workout of these formulas can be viewed here on this [Khan Academy video](https://www.khanacademy.org/math/statistics-probability/describing-relationships-quantitative-data/more-on-regression/v/proof-part-4-minimizing-squared-error-to-regression-line)
 
+
 The slope can also be worked out as follows if correlation coefficient (R) and Standard Deviation of X and Y are known for the data
 
 ![](http://chart.apis.google.com/chart?cht=tx&chl=m=\frac{SD_y}{SD_x}.R) 
