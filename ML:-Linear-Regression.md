@@ -72,7 +72,7 @@ and by using this
 
 The best fit line obtained using those values is also called as **OLS regression line**
 
-### Measuring Accuracy
+# Measuring Accuracy
 
 How accurate is our model? How good is our best fit line ?
 
