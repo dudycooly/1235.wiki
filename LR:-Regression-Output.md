@@ -1,0 +1,1 @@
+[interpreting-computer-regression-data](https://www.khanacademy.org/math/statistics-probability/describing-relationships-quantitative-data/modal/v/interpreting-computer-regression-data)
